@@ -4,24 +4,26 @@
     "external_mutation": "DENY_WITHOUT_EXPLICIT_AUTHORIZATION",
     "mode": "sovereign"
   },
-  "last_event_hash": "d83c0d2b4d7a3882e65b4dd770de9ea49517b41beb416afcc35cdbb56cec1cc7",
+  "last_event_hash": "392d5c52b8b8fa724f9c760db7254b2b309f6da1c307dda68ec68ce4cd56a69c",
   "last_observation": {
     "actor": "contact-runtime",
     "authority": "observation",
     "claim": "GitHub repository API observation",
-    "event_hash": "d83c0d2b4d7a3882e65b4dd770de9ea49517b41beb416afcc35cdbb56cec1cc7",
+    "event_hash": "392d5c52b8b8fa724f9c760db7254b2b309f6da1c307dda68ec68ce4cd56a69c",
     "evidence": {
-      "error": "HTTP Error 403: rate limit exceeded",
-      "error_type": "HTTPError",
-      "ok": false
+      "default_branch": "main",
+      "full_name": "No-Gas-Labs-Official/ngl001-def4us28",
+      "ok": true,
+      "pushed_at": "2026-12-24T09:30:58Z",
+      "status": 200
     },
-    "previous_hash": "ddd8878846a1668ad6749ac1635f4c0f26f3302909497083226a09812acd737f",
+    "previous_hash": "d83c0d2b4d7a3882e65b4dd770de9ea49517b41beb416afcc35cdbb56cec1cc7",
     "schema": "ngl.contact.event.v1",
-    "timestamp": "2026-12-24T09:30:57.548233+00:00",
+    "timestamp": "2026-12-24T16:49:00.006187+00:00",
     "type": "EXTERNAL_OBSERVATION"
   },
-  "next_transition": "RETRY_OBSERVATION",
-  "phase": "OBSERVATION_FAILED",
-  "run_count": 329,
+  "next_transition": "AWAIT_FOUNDER_OR_NEXT_STEPWIRE",
+  "phase": "OBSERVED",
+  "run_count": 330,
   "schema": "ngl.contact.state.v1"
 }
