@@ -4,26 +4,26 @@
     "external_mutation": "DENY_WITHOUT_EXPLICIT_AUTHORIZATION",
     "mode": "sovereign"
   },
-  "last_event_hash": "862f02971f97680d4e2ffdf690857c65be559e34376fcc52855a976107d3a2f8",
+  "last_event_hash": "410b238b11db653e05980e0e883f890bc40085665c8038d097fd68c60cd97feb",
   "last_observation": {
     "actor": "contact-runtime",
     "authority": "observation",
     "claim": "GitHub repository API observation",
-    "event_hash": "862f02971f97680d4e2ffdf690857c65be559e34376fcc52855a976107d3a2f8",
+    "event_hash": "410b238b11db653e05980e0e883f890bc40085665c8038d097fd68c60cd97feb",
     "evidence": {
       "default_branch": "main",
       "full_name": "No-Gas-Labs-Official/ngl001-def4us28",
       "ok": true,
-      "pushed_at": "2026-12-28T11:59:51Z",
+      "pushed_at": "2026-12-28T22:17:58Z",
       "status": 200
     },
-    "previous_hash": "785e80c8a52069b85f929e38c2a7155da1cd5ed5211cee3a135285b9f197dbfb",
+    "previous_hash": "862f02971f97680d4e2ffdf690857c65be559e34376fcc52855a976107d3a2f8",
     "schema": "ngl.contact.event.v1",
-    "timestamp": "2026-12-28T22:17:56.811173+00:00",
+    "timestamp": "2026-12-29T04:16:31.241632+00:00",
     "type": "EXTERNAL_OBSERVATION"
   },
   "next_transition": "AWAIT_FOUNDER_OR_NEXT_STEPWIRE",
   "phase": "OBSERVED",
-  "run_count": 348,
+  "run_count": 349,
   "schema": "ngl.contact.state.v1"
 }
